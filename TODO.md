@@ -17,9 +17,9 @@
 
 - [x] สร้าง Next.js App Router project ด้วย TypeScript
 - [x] ติดตั้งและตั้งค่า Tailwind CSS
-- [ ] ตั้งค่า Git และเชื่อมต่อ Vercel
+- [x] ตั้งค่า Git และเชื่อมต่อ GitHub repository บน branch `main`
 - [ ] แยก Environment: Development, Preview และ Production
-- [ ] ตั้งค่า metadata, favicon, `robots.txt` และ security headers
+- [x] ตั้งค่า metadata, provisional favicon จาก ThaiYo logo, `robots.txt` และ security headers
 
 ### Theme from reference image
 
