@@ -60,7 +60,7 @@
 ### Phase 1 release
 
 - [x] ตรวจสอบ typecheck, lint และ production build
-- [ ] เพิ่ม unit tests สำหรับการแปลงปีและคำนวณอายุ
+- [x] เพิ่ม unit tests สำหรับการแปลงปีและคำนวณอายุ
 - [ ] เพิ่ม browser test สำหรับ flow: เปิดเว็บ → กรอกอายุ → ผ่าน/ไม่ผ่าน → ดู Disclaimer
 - [ ] ตรวจสอบ accessibility, contrast, focus state และ reduced motion ด้วย browser จริง
 - [ ] ทดสอบ Vercel Preview deployment
@@ -140,7 +140,7 @@
 ## Definition of done
 
 - [x] ผ่าน type check, lint และ production build
-- [ ] ผ่าน tests ที่เกี่ยวข้อง
+- [x] ผ่าน tests ที่เกี่ยวข้อง
 - [ ] ผ่าน accessibility และ responsive review
 - [ ] ไม่มีเนื้อหาทางกฎหมายหรือ product claims ที่ยังไม่ได้รับอนุมัติ
 - [ ] Preview deployment ผ่านการตรวจสอบ

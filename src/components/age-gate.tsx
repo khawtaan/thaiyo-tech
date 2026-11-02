@@ -2,8 +2,8 @@
 
 import { FormEvent, useState } from "react";
 import { useRouter } from "next/navigation";
+import { validateBirthYears } from "@/lib/age-validation";
 
-const LEGAL_AGE = 20;
 const VERIFIED_KEY = "thaiyo-age-verified";
 
 type ValidationState = "idle" | "error";
@@ -21,25 +21,21 @@ export default function AgeGate() {
     const beInput = buddhistYear.trim();
     const currentYear = new Date().getFullYear();
 
-    if (!adInput && !beInput) {
+    const result = validateBirthYears(adInput, beInput, currentYear);
+
+    if (result.code === "missing-year") {
       setStatus("error");
       setMessage("กรุณากรอกปีเกิด ค.ศ. หรือ พ.ศ. อย่างใดอย่างหนึ่ง");
       return;
     }
 
-    const ad = adInput ? Number(adInput) : Number(beInput) - 543;
-    const be = beInput ? Number(beInput) : ad + 543;
-    const validYear = Number.isInteger(ad) && ad >= 1900 && ad <= currentYear;
-    const matchingYears = !adInput || !beInput || be === ad + 543;
-    const oldEnough = currentYear - ad >= LEGAL_AGE;
-
-    if (!validYear || !matchingYears) {
+    if (result.code === "invalid-year" || result.code === "mismatched-years") {
       setStatus("error");
       setMessage("กรุณาตรวจสอบปีเกิดที่กรอกให้ถูกต้อง หากกรอกทั้งสองแบบต้องตรงกัน");
       return;
     }
 
-    if (!oldEnough) {
+    if (result.code === "underage") {
       setStatus("error");
       setMessage("เว็บไซต์นี้สำหรับผู้ที่มีอายุครบ 20 ปีบริบูรณ์ขึ้นไปเท่านั้น");
       return;
