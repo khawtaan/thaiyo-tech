@@ -113,6 +113,7 @@
 - [x] ปรับการ blend พื้นหลังโลโก้ให้กลมกลืนกับหน้าเว็บ
 - [x] ทำ responsive layout สำหรับ mobile, tablet และ desktop
 - [x] เพิ่ม optimized images ด้วย Next.js Image
+- [x] เพิ่มปุ่ม Back to top ใน Landing, Main และ Disclaimer สำหรับหน้าที่มีการ scroll
 
 ### Phase 2 release
 
