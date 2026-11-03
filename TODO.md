@@ -96,8 +96,8 @@
 
 ### Design and implementation
 
-- [ ] กำหนด visual direction จาก label และ packaging จริง
-- [ ] สร้าง design tokens สำหรับสี, typography, spacing และ motion
+- [x] กำหนด visual direction จาก asset ที่มีอยู่และ Theme baseline; รอปรับอีกครั้งเมื่อได้รับ packaging จริง
+- [x] สร้าง design tokens สำหรับสี, typography, spacing และ motion
 - [x] สร้าง route `/main`
 - [x] ทำ Hero section และ product photography layout
 - [x] ปรับ Hero เป็นภาพบรรยากาศนาไทยและการหมักสาโท ให้สอดคล้องกับ Mood & Tone
@@ -117,9 +117,11 @@
 ### Phase 2 release
 
 - [ ] ตรวจสอบ claims ทุกข้อความกับข้อมูลที่อนุมัติแล้ว
-- [ ] ตรวจสอบการเข้าถึง `/product` ต้องผ่าน age gate
+- [x] ตรวจสอบการเข้าถึง `/main` ต้องผ่าน age gate
 - [ ] ทดสอบ performance, SEO, accessibility และ social sharing metadata
-- [ ] ทดสอบ Vercel Preview และ Production deployment
+  - [x] ตรวจสอบ route structure, image alt text, accessibility snapshot และ metadata
+  - [ ] วัด performance budget ด้วยข้อมูลภาพและอุปกรณ์เป้าหมายจริง
+- [x] ทดสอบ Vercel Preview และ Production deployment
 
 ## Phase 3 — กำหนดภายหลัง
 
