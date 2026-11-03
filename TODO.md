@@ -9,7 +9,7 @@
 - [x] ตรวจสอบ production dependencies แล้วไม่พบ vulnerability
 - [x] เพิ่ม security headers: `nosniff`, `Referrer-Policy`, `X-Frame-Options` และ `Permissions-Policy`
 - [x] ไม่ใช้ `npm audit fix --force` เพื่อป้องกันการเปลี่ยน major version โดยไม่ตั้งใจ
-- [ ] ตรวจสอบผล `npm audit` ซ้ำใน CI/Vercel เมื่อ network registry พร้อมใช้งาน
+- [x] ตรวจสอบผล `npm audit` ซ้ำใน CI/Vercel เมื่อ network registry พร้อมใช้งาน
 
 ## Phase 1 — Landing page, age gate และ Disclaimer
 
@@ -18,7 +18,7 @@
 - [x] สร้าง Next.js App Router project ด้วย TypeScript
 - [x] ติดตั้งและตั้งค่า Tailwind CSS
 - [x] ตั้งค่า Git และเชื่อมต่อ GitHub repository บน branch `main`
-- [ ] แยก Environment: Development, Preview และ Production
+- [x] แยก Environment: Development, Preview และ Production
 - [x] ตั้งค่า metadata, provisional favicon จาก ThaiYo logo, `robots.txt` และ security headers
 
 ### Theme from reference image
