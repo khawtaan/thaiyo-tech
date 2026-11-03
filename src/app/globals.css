@@ -103,7 +103,7 @@ button, input { font: inherit; }
 .product-code { color: var(--color-gold-deep); font: 700 .75rem var(--font-display); letter-spacing: .14em; }
 .flavor-product-image { position: absolute; right: 5%; bottom: -3rem; width: min(25%, 13rem); aspect-ratio: 512 / 1316; background-image: url("/images/product_set.png"); background-repeat: no-repeat; background-size: 400% 100%; filter: drop-shadow(0 1.5rem 1rem rgb(57 37 15 / 18%)); }
 .flavor-product-original { background-position: 0 0; }
-.flavor-product-yuzu { background-position: 33.333% 0; }
+.flavor-product-yuzu { background-position: 36.5% 0; }
 .flavor-product-lychee { background-position: 66.666% 0; }
 .flavor-product-thai-herbal { background-position: 100% 0; }
 .product-info-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
