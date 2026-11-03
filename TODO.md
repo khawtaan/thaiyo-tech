@@ -63,7 +63,7 @@
 - [x] เพิ่ม unit tests สำหรับการแปลงปีและคำนวณอายุ
 - [x] เพิ่ม browser test สำหรับ flow: เปิดเว็บ → กรอกอายุ → ผ่าน/ไม่ผ่าน → ดู Disclaimer
 - [x] ตรวจสอบ accessibility, contrast, focus state และ reduced motion ด้วย browser จริง
-- [ ] ทดสอบ Vercel Preview deployment
+- [x] ทดสอบ Vercel Preview deployment
 - [x] ตรวจสอบ production build และโดเมนจริง
 
 ### Phase 1 next actions
@@ -143,7 +143,7 @@
 - [x] ผ่าน tests ที่เกี่ยวข้อง
 - [x] ผ่าน accessibility และ responsive review
 - [ ] ไม่มีเนื้อหาทางกฎหมายหรือ product claims ที่ยังไม่ได้รับอนุมัติ
-- [ ] Preview deployment ผ่านการตรวจสอบ
+- [x] Preview deployment ผ่านการตรวจสอบ
 - [x] Production deployment บน Vercel สำเร็จ
 - [ ] อัปเดตสถานะงานและเอกสารประกอบให้ตรงกับ implementation จริง
 
