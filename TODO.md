@@ -64,7 +64,7 @@
 - [x] เพิ่ม browser test สำหรับ flow: เปิดเว็บ → กรอกอายุ → ผ่าน/ไม่ผ่าน → ดู Disclaimer
 - [x] ตรวจสอบ accessibility, contrast, focus state และ reduced motion ด้วย browser จริง
 - [ ] ทดสอบ Vercel Preview deployment
-- [ ] ตรวจสอบ production build และโดเมนจริง
+- [x] ตรวจสอบ production build และโดเมนจริง
 
 ### Phase 1 next actions
 
@@ -75,8 +75,7 @@
 5. [x] ทดสอบหน้า `/disclaimer` ก่อนและหลังยืนยันอายุ
 6. [x] ตรวจสอบการแสดงผลบน mobile, tablet และ desktop
 7. [ ] ให้เจ้าของโครงการอนุมัติข้อความ Age Gate และ Disclaimer
-8. [ ] เชื่อม Git repository กับ Vercel Preview
-   > Blocked: ต้อง login Vercel และเชื่อม GitHub account/repository ก่อนจึง import โปรเจกต์ได้
+8. [x] เชื่อม Git repository กับ Vercel Preview
 9. [x] ทำ browser test สำหรับ Landing, Age Gate และ Disclaimer
 10. [ ] ตรวจสอบ Production deployment หลัง legal/content approval
 
@@ -145,6 +144,6 @@
 - [x] ผ่าน accessibility และ responsive review
 - [ ] ไม่มีเนื้อหาทางกฎหมายหรือ product claims ที่ยังไม่ได้รับอนุมัติ
 - [ ] Preview deployment ผ่านการตรวจสอบ
-- [ ] Production deployment บน Vercel สำเร็จ
+- [x] Production deployment บน Vercel สำเร็จ
 - [ ] อัปเดตสถานะงานและเอกสารประกอบให้ตรงกับ implementation จริง
 
