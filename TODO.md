@@ -45,6 +45,11 @@
 - [x] ป้องกันการเข้าถึงหน้า Product ก่อนผ่าน age gate
 - [x] กำหนดวิธีจดจำสถานะการยืนยันอายุและระยะเวลาที่เหมาะสม
 - [ ] ทดสอบ keyboard navigation, screen reader, mobile และกรณีปิด JavaScript
+  - [x] ตรวจสอบชื่อฟิลด์และ semantic focus ด้วย browser accessibility snapshot
+  - [x] ตรวจสอบ focus-visible ของช่องกรอกปีและปุ่มยืนยัน
+  - [x] เพิ่มข้อความ fallback เมื่อปิด JavaScript พร้อมคง route guard ของ `/main`
+  - [ ] ทดสอบด้วย screen reader จริง
+  - [ ] ทดสอบการปิด JavaScript ใน browser จริง
 
 ### Disclaimer page
 
