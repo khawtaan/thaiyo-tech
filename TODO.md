@@ -123,6 +123,7 @@
   - [x] ตรวจสอบ route structure, image alt text, accessibility snapshot และ metadata
   - [x] ตรวจสอบ page title, description, robots, Open Graph และ Twitter metadata บน Production
   - [x] ตรวจสอบ Production navigation, named interactive controls และ image completeness
+  - [x] ตรวจสอบ mobile viewport 390px และไม่พบ horizontal overflow
   - [ ] วัด performance budget ด้วยข้อมูลภาพและอุปกรณ์เป้าหมายจริง
 - [x] ทดสอบ Vercel Preview และ Production deployment
 
