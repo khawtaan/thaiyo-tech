@@ -176,7 +176,7 @@
 - [x] สร้าง technical design และ data interface สำหรับ mock adapter
 - [x] เพิ่ม unit tests สำหรับการ normalize Code และ mock batch states
 - [x] บันทึก responsive device review สำหรับ manual code, QR scan, mobile และ desktop
-- [ ] สร้าง backlog และจัดลำดับความสำคัญ
+- [x] สร้าง backlog และจัดลำดับความสำคัญใน [Phase 3–5 Backlog](./PHASE3-5-BACKLOG.md)
 - [x] จัดทำ [Phase 3–5 demo system design](./PHASES-3-5-DESIGN.md) โดยไม่ใช้ database
 
 ### Ideas for later consideration
