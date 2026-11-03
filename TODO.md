@@ -10,6 +10,7 @@
 - [x] เพิ่ม security headers: `nosniff`, `Referrer-Policy`, `X-Frame-Options` และ `Permissions-Policy`
 - [x] ไม่ใช้ `npm audit fix --force` เพื่อป้องกันการเปลี่ยน major version โดยไม่ตั้งใจ
 - [x] ตรวจสอบผล `npm audit` ซ้ำใน CI/Vercel เมื่อ network registry พร้อมใช้งาน
+- [x] กำหนด device review gate ที่ต้องผ่านก่อนทุก Vercel deployment
 
 ## Phase 1 — Landing page, age gate และ Disclaimer
 
@@ -127,6 +128,7 @@
   - [x] เก็บ baseline Production บน mobile: DOMContentLoaded ~1.03s, load ~1.40s, transfer ~74KB
   - [x] วัด performance budget ด้วยข้อมูลภาพและอุปกรณ์เป้าหมายจริง
 - [x] ทดสอบ Vercel Preview และ Production deployment
+- [x] เพิ่ม [device review gate](./DEVICE-REVIEW.md) สำหรับการตรวจอุปกรณ์อื่นก่อน deploy
 
 ## Phase 3 — Traceability และ Product Info
 

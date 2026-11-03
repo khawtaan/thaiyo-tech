@@ -26,7 +26,8 @@
 
 ## Deployment workflow
 
-- Push ไป `main` จะ deploy Production ผ่าน Vercel
+- ตรวจสอบ [DEVICE-REVIEW.md](./DEVICE-REVIEW.md) ให้ครบก่อน merge/push ทุกครั้ง
+- Push ไป `main` จะ deploy Production ผ่าน Vercel หลัง device review ผ่านแล้วเท่านั้น
 - Push ไป `preview` จะสร้าง Preview deployment
 - ตรวจสอบผล deployment ได้จาก Vercel project `thaiyo-tech`
 
@@ -36,7 +37,8 @@
 2. Push ไป `preview` เพื่อทดสอบ Traceability และ Product Info บน Preview URL
 3. ตรวจสอบ age-gate redirect, mobile layout, random flavor, product image และ radar chart
 4. ตรวจสอบ mock status pages ด้วย `TY-DEMO-PENDING`, `TY-DEMO-RECALLED` และ `TY-DEMO-EXPIRED`
-5. Merge/push ไป `main` เมื่อ demo content ผ่านการ review
+5. ทำ [DEVICE-REVIEW.md](./DEVICE-REVIEW.md) ให้ครบทุกอุปกรณ์/viewport และเก็บ evidence
+6. Merge/push ไป `main` เมื่อ device review และ demo content ผ่านการ review
 
 ## Pending approval
 
