@@ -76,6 +76,7 @@
 6. [x] ตรวจสอบการแสดงผลบน mobile, tablet และ desktop
 7. [ ] ให้เจ้าของโครงการอนุมัติข้อความ Age Gate และ Disclaimer
 8. [ ] เชื่อม Git repository กับ Vercel Preview
+   > Blocked: ต้อง login Vercel และเชื่อม GitHub account/repository ก่อนจึง import โปรเจกต์ได้
 9. [x] ทำ browser test สำหรับ Landing, Age Gate และ Disclaimer
 10. [ ] ตรวจสอบ Production deployment หลัง legal/content approval
 
