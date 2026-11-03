@@ -121,6 +121,8 @@
 - [x] ตรวจสอบการเข้าถึง `/main` ต้องผ่าน age gate
 - [ ] ทดสอบ performance, SEO, accessibility และ social sharing metadata
   - [x] ตรวจสอบ route structure, image alt text, accessibility snapshot และ metadata
+  - [x] ตรวจสอบ page title, description, robots, Open Graph และ Twitter metadata บน Production
+  - [x] ตรวจสอบ Production navigation, named interactive controls และ image completeness
   - [ ] วัด performance budget ด้วยข้อมูลภาพและอุปกรณ์เป้าหมายจริง
 - [x] ทดสอบ Vercel Preview และ Production deployment
 
