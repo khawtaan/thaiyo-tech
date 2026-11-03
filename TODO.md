@@ -73,7 +73,7 @@
 3. [x] ทดสอบปีไม่ตรงกัน, ปีอนาคต และอายุต่ำกว่า 20 ปี
 4. [x] รองรับการกรอกปีเกิดเพียง ค.ศ. หรือ พ.ศ. อย่างใดอย่างหนึ่ง
 5. [x] ทดสอบหน้า `/disclaimer` ก่อนและหลังยืนยันอายุ
-6. [ ] ตรวจสอบการแสดงผลบน mobile, tablet และ desktop
+6. [x] ตรวจสอบการแสดงผลบน mobile, tablet และ desktop
 7. [ ] ให้เจ้าของโครงการอนุมัติข้อความ Age Gate และ Disclaimer
 8. [ ] เชื่อม Git repository กับ Vercel Preview
 9. [x] ทำ browser test สำหรับ Landing, Age Gate และ Disclaimer
@@ -106,7 +106,7 @@
 - [x] เพิ่มลิงก์ Disclaimer และ navigation ระหว่าง sections
 - [x] ทำรูปแบบ header navigation ให้สอดคล้องกันทุกลิงก์ รวม Disclaimer
 - [x] ปรับการ blend พื้นหลังโลโก้ให้กลมกลืนกับหน้าเว็บ
-- [ ] ทำ responsive layout สำหรับ mobile, tablet และ desktop
+- [x] ทำ responsive layout สำหรับ mobile, tablet และ desktop
 - [x] เพิ่ม optimized images ด้วย Next.js Image
 
 ### Phase 2 release
