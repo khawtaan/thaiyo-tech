@@ -59,7 +59,7 @@ button, input { font: inherit; }
 .policy-page { min-height: 100svh; padding-top: 3rem; padding-bottom: 4rem; }
 .policy-header { max-width: 48rem; padding: 2rem 0 4rem; border-bottom: 1px solid var(--color-border); }
 .policy-logo-link { display: inline-block; margin-bottom: 3rem; }
-.policy-logo { width: 10rem; height: auto; mix-blend-mode: multiply; }
+.policy-logo { width: 10rem; height: auto; mix-blend-mode: multiply; filter: saturate(.65) contrast(1.12) brightness(1.04); }
 .policy-header h1 { margin: 1rem 0; max-width: 34rem; font-family: var(--font-display); font-size: clamp(2rem, 5vw, 4rem); line-height: 1.08; }
 .policy-header > p:last-child { color: #6c5b49; }
 .policy-content { max-width: 48rem; padding-top: 3rem; }
