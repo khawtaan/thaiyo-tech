@@ -145,5 +145,5 @@
 - [ ] ไม่มีเนื้อหาทางกฎหมายหรือ product claims ที่ยังไม่ได้รับอนุมัติ
 - [x] Preview deployment ผ่านการตรวจสอบ
 - [x] Production deployment บน Vercel สำเร็จ
-- [ ] อัปเดตสถานะงานและเอกสารประกอบให้ตรงกับ implementation จริง
+- [x] อัปเดตสถานะงานและเอกสารประกอบให้ตรงกับ implementation จริง
 
