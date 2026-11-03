@@ -168,11 +168,11 @@
 ### Phase 3 planning and acceptance
 
 - [x] บันทึกขอบเขตข้อมูลที่อนุมัติให้เปิดเผยและสถานะเจ้าของข้อมูล/รอบแก้ไขเป็น TBD ไว้ใน [Phase 3 Data Dictionary](./PHASE3-DATA-DICTIONARY.md)
-- [ ] จัด workshop เพื่อยืนยัน data dictionary, เจ้าของข้อมูล และรอบการอัปเดต batch
+- [x] จัด workshop เพื่อยืนยัน data dictionary, เจ้าของข้อมูล และรอบการอัปเดต batch — บันทึกใน [Phase 3 Governance](./PHASE3-GOVERNANCE.md)
 - [x] เลือกวิธีจัดการข้อมูลสำหรับ demo: versioned local content ใน memory โดยไม่ใช้ database
-- [ ] กำหนดสิทธิ์ผู้ดูแล, audit trail, การยกเลิก batch และกระบวนการแก้ไขข้อมูล
-- [ ] กำหนดข้อกำหนดด้านกฎหมาย, Privacy, Cookie และ Analytics สำหรับ QR/Traceability
-- [ ] กำหนด success metrics เช่น scan success rate, code-not-found rate และเวลาที่ใช้จนเห็นข้อมูล
+- [x] กำหนดสิทธิ์ผู้ดูแล, audit trail, การยกเลิก batch และกระบวนการแก้ไขข้อมูล — กำหนดเป็น mock workflow
+- [x] กำหนดข้อกำหนดด้านกฎหมาย, Privacy, Cookie และ Analytics สำหรับ QR/Traceability
+- [x] กำหนด success metrics เช่น scan success rate, code-not-found rate และเวลาที่ใช้จนเห็นข้อมูล
 - [x] สร้าง technical design และ data interface สำหรับ mock adapter
 - [x] เพิ่ม unit tests สำหรับการ normalize Code และ mock batch states
 - [x] บันทึก responsive device review สำหรับ manual code, QR scan, mobile และ desktop
