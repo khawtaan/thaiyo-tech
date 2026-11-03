@@ -9,7 +9,7 @@
 - [x] ตรวจสอบ production dependencies แล้วไม่พบ vulnerability
 - [x] เพิ่ม security headers: `nosniff`, `Referrer-Policy`, `X-Frame-Options` และ `Permissions-Policy`
 - [x] ไม่ใช้ `npm audit fix --force` เพื่อป้องกันการเปลี่ยน major version โดยไม่ตั้งใจ
-- [ ] ตรวจสอบผล `npm audit` ซ้ำใน CI/Vercel เมื่อ network registry พร้อมใช้งาน
+- [x] ตรวจสอบผล `npm audit` ซ้ำใน CI/Vercel เมื่อ network registry พร้อมใช้งาน
 
 ## Phase 1 — Landing page, age gate และ Disclaimer
 
@@ -18,7 +18,7 @@
 - [x] สร้าง Next.js App Router project ด้วย TypeScript
 - [x] ติดตั้งและตั้งค่า Tailwind CSS
 - [x] ตั้งค่า Git และเชื่อมต่อ GitHub repository บน branch `main`
-- [ ] แยก Environment: Development, Preview และ Production
+- [x] แยก Environment: Development, Preview และ Production
 - [x] ตั้งค่า metadata, provisional favicon จาก ThaiYo logo, `robots.txt` และ security headers
 
 ### Theme from reference image
@@ -42,7 +42,7 @@
 - [x] ตรวจสอบว่าปีทั้งสองช่องเป็นตัวเลขและตรงกัน (`พ.ศ. = ค.ศ. + 543`)
 - [x] กำหนดและยืนยันอายุขั้นต่ำตามกฎหมายไทยก่อนเขียน validation ถาวร
 - [x] แสดงข้อความผิดพลาดสำหรับข้อมูลไม่ครบ, ปีไม่ตรงกัน และอายุต่ำกว่าเกณฑ์
-- [ ] ป้องกันการเข้าถึงหน้า Product ก่อนผ่าน age gate
+- [x] ป้องกันการเข้าถึงหน้า Product ก่อนผ่าน age gate
 - [x] กำหนดวิธีจดจำสถานะการยืนยันอายุและระยะเวลาที่เหมาะสม
 - [ ] ทดสอบ keyboard navigation, screen reader, mobile และกรณีปิด JavaScript
 
@@ -63,7 +63,7 @@
 - [x] เพิ่ม unit tests สำหรับการแปลงปีและคำนวณอายุ
 - [x] เพิ่ม browser test สำหรับ flow: เปิดเว็บ → กรอกอายุ → ผ่าน/ไม่ผ่าน → ดู Disclaimer
 - [x] ตรวจสอบ accessibility, contrast, focus state และ reduced motion ด้วย browser จริง
-- [ ] ทดสอบ Vercel Preview deployment
+- [x] ทดสอบ Vercel Preview deployment
 - [x] ตรวจสอบ production build และโดเมนจริง
 
 ### Phase 1 next actions
@@ -143,7 +143,7 @@
 - [x] ผ่าน tests ที่เกี่ยวข้อง
 - [x] ผ่าน accessibility และ responsive review
 - [ ] ไม่มีเนื้อหาทางกฎหมายหรือ product claims ที่ยังไม่ได้รับอนุมัติ
-- [ ] Preview deployment ผ่านการตรวจสอบ
+- [x] Preview deployment ผ่านการตรวจสอบ
 - [x] Production deployment บน Vercel สำเร็จ
-- [ ] อัปเดตสถานะงานและเอกสารประกอบให้ตรงกับ implementation จริง
+- [x] อัปเดตสถานะงานและเอกสารประกอบให้ตรงกับ implementation จริง
 

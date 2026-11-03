@@ -42,6 +42,7 @@ export default function AgeGate() {
     }
 
     window.localStorage.setItem(VERIFIED_KEY, "true");
+    document.cookie = `${VERIFIED_KEY}=true; Max-Age=2592000; Path=/; SameSite=Lax`;
     setStatus("idle");
     setMessage("ยืนยันสำเร็จ");
     router.push("/main");
