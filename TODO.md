@@ -167,6 +167,7 @@
 
 ### Phase 3 planning and acceptance
 
+- [x] บันทึกขอบเขตข้อมูลที่อนุมัติให้เปิดเผยและสถานะเจ้าของข้อมูล/รอบแก้ไขเป็น TBD ไว้ใน [Phase 3 Data Dictionary](./PHASE3-DATA-DICTIONARY.md)
 - [ ] จัด workshop เพื่อยืนยัน data dictionary, เจ้าของข้อมูล และรอบการอัปเดต batch
 - [x] เลือกวิธีจัดการข้อมูลสำหรับ demo: versioned local content ใน memory โดยไม่ใช้ database
 - [ ] กำหนดสิทธิ์ผู้ดูแล, audit trail, การยกเลิก batch และกระบวนการแก้ไขข้อมูล
