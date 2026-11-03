@@ -104,7 +104,7 @@ type TraceabilityRepository = {
 - Field cards: อุณหภูมิ, ความชื้นดิน, ปริมาณน้ำ และสถานะ sensor โดยติดป้าย `Simulated`
 - Origin map: แผนที่แบบภาพประกอบหรือ block map ไม่ใช้พิกัดจริง
 - Trend chart: กราฟย้อนหลังจาก array ใน memory
-- Alert panel: แจ้งเตือนตัวอย่าง เช่น sensor offline หรือค่าผิดช่วง
+- Weather sample panel: แสดงแนวโน้มอากาศจำลองย้อนหลัง 2 วันและล่วงหน้า 3 วัน พร้อมระบุชัดว่าไม่ใช่พยากรณ์จากหน่วยงานทางการ
 
 ### Interface
 

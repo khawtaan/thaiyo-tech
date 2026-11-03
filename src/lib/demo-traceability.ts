@@ -1,5 +1,11 @@
 export type DemoBatchStatus = "published" | "pending" | "recalled" | "expired";
 
+export type DemoTimelineEvent = {
+  label: string;
+  detail: string;
+  status: "approved" | "demo";
+};
+
 export type DemoBatch = {
   code: string;
   batchNumber: string;
@@ -9,6 +15,9 @@ export type DemoBatch = {
   riceVariety: string;
   origin: string;
   productionNote: string;
+  originStory?: string;
+  timeline?: DemoTimelineEvent[];
+  originArea?: { region: string; province: string; disclosure: string };
 };
 
 const DEMO_BATCHES: Record<string, DemoBatch> = {
@@ -21,6 +30,13 @@ const DEMO_BATCHES: Record<string, DemoBatch> = {
     riceVariety: "ข้าวเหนียว กข.6",
     origin: "ภาคตะวันออกเฉียงเหนือ · จังหวัดร้อยเอ็ด",
     productionNote: "ข้อมูลการผลิตตัวอย่างสำหรับ mockup",
+    originStory: "ข้าวเหนียว กข.6 จาก จังหวัดร้อยเอ็ด เป็น วัตถุดิบหลัก ของ ThaiYo เราคัดเลือก เมล็ดข้าว ที่สะท้อน อัตลักษณ์ ของ ภาคอีสาน และ เชื่อมโยง เรื่องราว ของ แหล่งปลูก เข้ากับ ประสบการณ์ การดื่ม ที่ร่วมสมัย รสชาติ ที่ได้ จึง มี ความนุ่มนวล หอม ข้าว และ ดื่มง่าย ข้อมูล ชุดนี้ เป็น เรื่องเล่า สำหรับ mockup เพื่อให้ ผู้ดื่ม มองเห็น ที่มา ของ วัตถุดิบ อย่างชัดเจน โดย แสดง เฉพาะ ระดับ จังหวัด และ ไม่เปิดเผย พิกัด หรือ รายละเอียด พื้นที่ ที่อาจ กระทบ ความเป็นส่วนตัว ของ ชุมชน",
+    timeline: [
+      { label: "วัตถุดิบ", detail: "ข้าวเหนียว กข.6 · ภาคตะวันออกเฉียงเหนือ", status: "approved" },
+      { label: "การตรวจสอบ", detail: "ข้อมูล mockup ณ วันที่ 15 มีนาคม 2026", status: "demo" },
+      { label: "การบรรจุ", detail: "ThaiYo Sticky Rice Sato · ขนาด 330 ml", status: "approved" },
+    ],
+    originArea: { region: "ภาคตะวันออกเฉียงเหนือ", province: "จังหวัดร้อยเอ็ด", disclosure: "แสดงระดับภูมิภาคและจังหวัดเท่านั้น ไม่เปิดเผยพิกัดจริง" },
   },
   "TY-DEMO-PENDING": {
     code: "TY-DEMO-PENDING",
@@ -63,6 +79,13 @@ const DEFAULT_BATCH: DemoBatch = {
   riceVariety: "ข้าวเหนียว กข.6",
   origin: "ภาคตะวันออกเฉียงเหนือ · จังหวัดร้อยเอ็ด",
   productionNote: "ข้อมูลการผลิตตัวอย่างสำหรับ mockup",
+  originStory: "ข้าวเหนียว กข.6 จาก จังหวัดร้อยเอ็ด เป็น วัตถุดิบหลัก ของ ThaiYo เราคัดเลือก เมล็ดข้าว ที่สะท้อน อัตลักษณ์ ของ ภาคอีสาน และ เชื่อมโยง เรื่องราว ของ แหล่งปลูก เข้ากับ ประสบการณ์ การดื่ม ที่ร่วมสมัย รสชาติ ที่ได้ จึง มี ความนุ่มนวล หอม ข้าว และ ดื่มง่าย ข้อมูล ชุดนี้ เป็น เรื่องเล่า สำหรับ mockup เพื่อให้ ผู้ดื่ม มองเห็น ที่มา ของ วัตถุดิบ อย่างชัดเจน โดย แสดง เฉพาะ ระดับ จังหวัด และ ไม่เปิดเผย พิกัด หรือ รายละเอียด พื้นที่ ที่อาจ กระทบ ความเป็นส่วนตัว ของ ชุมชน",
+  timeline: [
+    { label: "วัตถุดิบ", detail: "ข้าวเหนียว กข.6 · ภาคตะวันออกเฉียงเหนือ", status: "approved" },
+    { label: "การตรวจสอบ", detail: "ข้อมูล mockup ณ วันที่ 15 มีนาคม 2026", status: "demo" },
+    { label: "การบรรจุ", detail: "ThaiYo Sticky Rice Sato · ขนาด 330 ml", status: "approved" },
+  ],
+  originArea: { region: "ภาคตะวันออกเฉียงเหนือ", province: "จังหวัดร้อยเอ็ด", disclosure: "แสดงระดับภูมิภาคและจังหวัดเท่านั้น ไม่เปิดเผยพิกัดจริง" },
 };
 
 export function normalizeDemoCode(code: string) {

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useParams, useSearchParams } from "next/navigation";
 import { getDemoFlavor } from "@/lib/demo-flavors";
 import { getDemoBatch } from "@/lib/demo-traceability";
@@ -33,6 +34,18 @@ export default function ProductInfoPage() {
         <article className="info-card"><span>พันธุ์ข้าว / Origin</span><strong>{batch.riceVariety}</strong><p>แหล่งที่มา: {batch.origin}<br />ข้อมูลตัวอย่างสำหรับ mockup</p></article>
         <article className="info-card"><span>Flavor</span><strong>{flavor.name}</strong><p>{flavor.note}</p></article>
       </section>
+      {isPublished && batch.timeline && batch.originArea && <section className="provenance-section" aria-labelledby="provenance-title">
+          <div className="provenance-heading"><p className="section-number">BATCH PROVENANCE</p><h2 id="provenance-title">จากวัตถุดิบสู่การบรรจุ</h2><p>ลำดับเหตุการณ์สำหรับการสาธิต โดยแสดงเฉพาะข้อมูลที่อนุมัติให้เปิดเผย</p></div>
+          <div className="provenance-intro">
+            <div className="provenance-main">
+              <div className="origin-story"><h3>เรื่องราวของวัตถุดิบข้าว</h3><p>{batch.originStory}</p></div>
+              <div className="provenance-layout">
+                <ol className="batch-timeline" aria-label="Batch production timeline">{batch.timeline.map((event) => <li key={event.label}><span className={`timeline-dot timeline-dot-${event.status}`} aria-hidden="true" /><div><strong>{event.label}</strong><p>{event.detail}</p><small>{event.status === "approved" ? "Approved demo information" : "Demo event"}</small></div></li>)}</ol>
+              </div>
+            </div>
+            <section className="origin-map-card" aria-labelledby="origin-map-title"><p className="section-number">ORIGIN AREA</p><h3 id="origin-map-title">แหล่งที่มาบนแผนที่ประเทศไทย</h3><div className="origin-map-visual" role="img" aria-label={`ประเทศไทย ไฮไลต์ ${batch.originArea.province}`}><Image src="/images/thailand-origin-map.png" alt="" width={1024} height={1536} /><span className="map-region-label">ประเทศไทย</span><span className="map-province-label">ไฮไลต์ {batch.originArea.province}</span></div></section>
+          </div>
+      </section>}
       <section className="taste-section" aria-labelledby="taste-title">
         <div><p className="section-number">TASTE NOTES</p><h2 id="taste-title">เรื่องราวของรสชาติ</h2></div>
         <p>{flavor.taste}</p>
