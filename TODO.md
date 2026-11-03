@@ -61,7 +61,7 @@
 
 - [x] ตรวจสอบ typecheck, lint และ production build
 - [x] เพิ่ม unit tests สำหรับการแปลงปีและคำนวณอายุ
-- [ ] เพิ่ม browser test สำหรับ flow: เปิดเว็บ → กรอกอายุ → ผ่าน/ไม่ผ่าน → ดู Disclaimer
+- [x] เพิ่ม browser test สำหรับ flow: เปิดเว็บ → กรอกอายุ → ผ่าน/ไม่ผ่าน → ดู Disclaimer
 - [ ] ตรวจสอบ accessibility, contrast, focus state และ reduced motion ด้วย browser จริง
 - [ ] ทดสอบ Vercel Preview deployment
 - [ ] ตรวจสอบ production build และโดเมนจริง
