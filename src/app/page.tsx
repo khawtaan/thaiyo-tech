@@ -17,6 +17,13 @@ export default function Home() {
 
           <div className="age-gate-wrap">
             <AgeGate />
+            <noscript>
+              <p className="noscript-message">
+                กรุณาเปิดใช้งาน JavaScript เพื่อยืนยันอายุและเข้าสู่เว็บไซต์
+                <br />
+                Please enable JavaScript to verify your age and continue.
+              </p>
+            </noscript>
           </div>
         </div>
       </section>

@@ -53,6 +53,7 @@ button, input { font: inherit; }
 .form-message.error { color: var(--color-error); }
 .form-message.success { color: #35623c; }
 .age-gate-note { margin: 1.25rem 0 0; color: #776b5f; font-size: .72rem; line-height: 1.6; text-align: center; }
+.noscript-message { margin: 1rem 0 0; padding: .8rem 1rem; border: 1px solid rgb(124 48 40 / 30%); color: var(--color-error); background: rgb(255 250 244 / 86%); font-size: .82rem; line-height: 1.6; }
 .landing-footer { display: flex; justify-content: space-between; gap: 1rem; padding: 1.2rem 1.5rem; color: #6c5b49; background: var(--color-ivory); font-size: .75rem; }
 .landing-footer p { margin: 0; font: 700 .7rem var(--font-display); letter-spacing: .18em; text-transform: uppercase; }
 .landing-footer a { text-underline-offset: .25rem; }
