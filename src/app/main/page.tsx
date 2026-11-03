@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import BackToTop from "@/components/back-to-top";
 
 const VERIFIED_KEY = "thaiyo-age-verified";
 
@@ -134,6 +135,7 @@ export default function MainPage() {
           <Link href="/disclaimer">ข้อกำหนดและเงื่อนไขการใช้งานเว็บไซต์</Link>
         </div>
       </footer>
+      <BackToTop />
     </main>
   );
 }

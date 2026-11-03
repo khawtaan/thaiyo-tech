@@ -1,5 +1,6 @@
 import Image from "next/image";
 import AgeGate from "@/components/age-gate";
+import BackToTop from "@/components/back-to-top";
 
 export default function Home() {
   return (
@@ -32,6 +33,7 @@ export default function Home() {
         <p>ThaiYo Craft Sato</p>
         <a href="/disclaimer">ข้อกำหนดและเงื่อนไขการใช้งานเว็บไซต์</a>
       </footer>
+      <BackToTop />
     </main>
   );
 }

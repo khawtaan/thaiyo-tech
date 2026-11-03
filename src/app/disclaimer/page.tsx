@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import BackToTop from "@/components/back-to-top";
 
 export default function DisclaimerPage() {
   return (
@@ -54,6 +55,7 @@ export default function DisclaimerPage() {
       </article>
 
       <footer className="policy-footer"><Link href="/">กลับสู่หน้าแรก</Link></footer>
+      <BackToTop />
     </main>
   );
 }
