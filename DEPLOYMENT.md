@@ -14,6 +14,7 @@
 
 - Production และ Preview เปิด Landing page ได้
 - Age Gate ยอมรับปี ค.ศ. 2000 และนำไป `/main`
+- เปิด `/main` โดยไม่มี age cookie จะถูก redirect กลับ Landing page
 - `/main` แสดง Company, Flavors และ Digital ครบ
 - `/disclaimer` เปิดได้โดยตรงก่อนยืนยันอายุ
 - Production domain แสดงสถานะ `Valid Configuration`
