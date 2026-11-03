@@ -35,6 +35,7 @@ export default function MainPage() {
           <a className="nav-link" href="#company">Company</a>
           <a className="nav-link" href="#flavors">Flavors</a>
           <a className="nav-link" href="#digital">Digital</a>
+          <Link className="nav-link" href="/traceability">Traceability</Link>
         </nav>
         <Link className="nav-link nav-policy" href="/disclaimer">Disclaimer</Link>
       </header>

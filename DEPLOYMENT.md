@@ -18,6 +18,10 @@
 - `/main` แสดง Company, Flavors และ Digital ครบ
 - `/disclaimer` เปิดได้โดยตรงก่อนยืนยันอายุ
 - Production domain แสดงสถานะ `Valid Configuration`
+- Local/Preview build รองรับ `/traceability` และ `/product-info/[code]`
+- Phase 3 mock flow: age gate → Main → Traceability → Code/Scan Demo → Product Info
+- Product Info ใช้ local mock data เท่านั้น และไม่มี environment variable หรือ database dependency
+- Mock batch states รองรับ published, pending, recalled และ expired
 - Preview build ผ่านหลังใช้ GitHub noreply email เป็น commit author
 
 ## Deployment workflow
@@ -25,6 +29,14 @@
 - Push ไป `main` จะ deploy Production ผ่าน Vercel
 - Push ไป `preview` จะสร้าง Preview deployment
 - ตรวจสอบผล deployment ได้จาก Vercel project `thaiyo-tech`
+
+## Phase 3 deploy checklist
+
+1. Run `npm test`, `npm run lint`, `npm run typecheck` และ `npm run build`
+2. Push ไป `preview` เพื่อทดสอบ Traceability และ Product Info บน Preview URL
+3. ตรวจสอบ age-gate redirect, mobile layout, random flavor, product image และ radar chart
+4. ตรวจสอบ mock status pages ด้วย `TY-DEMO-PENDING`, `TY-DEMO-RECALLED` และ `TY-DEMO-EXPIRED`
+5. Merge/push ไป `main` เมื่อ demo content ผ่านการ review
 
 ## Pending approval
 

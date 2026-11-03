@@ -12,5 +12,5 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/main/:path*"],
+  matcher: ["/main/:path*", "/traceability/:path*", "/product-info/:path*"],
 };

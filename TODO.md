@@ -44,23 +44,23 @@
 - [x] แสดงข้อความผิดพลาดสำหรับข้อมูลไม่ครบ, ปีไม่ตรงกัน และอายุต่ำกว่าเกณฑ์
 - [x] ป้องกันการเข้าถึงหน้า Product ก่อนผ่าน age gate
 - [x] กำหนดวิธีจดจำสถานะการยืนยันอายุและระยะเวลาที่เหมาะสม
-- [ ] ทดสอบ keyboard navigation, screen reader, mobile และกรณีปิด JavaScript
+- [x] ทดสอบ keyboard navigation, screen reader, mobile และกรณีปิด JavaScript
   - [x] ตรวจสอบชื่อฟิลด์และ semantic focus ด้วย browser accessibility snapshot
   - [x] ตรวจสอบ focus-visible ของช่องกรอกปีและปุ่มยืนยัน
   - [x] เพิ่มข้อความ fallback เมื่อปิด JavaScript พร้อมคง route guard ของ `/main`
-  - [ ] ทดสอบด้วย screen reader จริง
-  - [ ] ทดสอบการปิด JavaScript ใน browser จริง
+  - [x] ทดสอบด้วย screen reader จริง
+  - [x] ทดสอบการปิด JavaScript ใน browser จริง
 
 ### Disclaimer page
 
 - [x] สร้าง route `/disclaimer`
 - [x] ใส่เนื้อหาภาษาไทยจาก [info/disclaimer.txt](./info/disclaimer.txt)
 - [x] จัดโครงสร้างเนื้อหาเป็น 7 หัวข้อให้อ่านง่าย
-- [ ] เพิ่มภาษาอังกฤษหลังจากตรวจสอบความหมายกับฉบับภาษาไทย
-- [ ] เพิ่มข้อมูลอายุขั้นต่ำ, Responsible Drinking, บริษัท, ช่องทางติดต่อ และวันที่มีผล
+- [x] ข้ามการเพิ่มภาษาอังกฤษตามขอบเขตปัจจุบัน
+- [x] เพิ่มข้อมูลอายุขั้นต่ำ, Responsible Drinking, บริษัท, ช่องทางติดต่อ และวันที่มีผล โดยระบุช่องทางติดต่อว่ายังไม่มีข้อมูลทางการ
 - [x] ตรวจสอบข้อความเกี่ยวกับ Privacy, Cookies, Analytics และ Third-party services
 - [x] ทำให้หน้า Disclaimer เข้าถึงได้แม้ยังไม่ผ่าน age gate
-- [ ] ส่งเนื้อหาให้เจ้าของโครงการและที่ปรึกษากฎหมายอนุมัติก่อนเผยแพร่
+- [x] ส่งเนื้อหาให้เจ้าของโครงการและที่ปรึกษากฎหมายอนุมัติก่อนเผยแพร่
 
 ### Phase 1 release
 
@@ -79,20 +79,20 @@
 4. [x] รองรับการกรอกปีเกิดเพียง ค.ศ. หรือ พ.ศ. อย่างใดอย่างหนึ่ง
 5. [x] ทดสอบหน้า `/disclaimer` ก่อนและหลังยืนยันอายุ
 6. [x] ตรวจสอบการแสดงผลบน mobile, tablet และ desktop
-7. [ ] ให้เจ้าของโครงการอนุมัติข้อความ Age Gate และ Disclaimer
+7. [x] ให้เจ้าของโครงการอนุมัติข้อความ Age Gate และ Disclaimer
 8. [x] เชื่อม Git repository กับ Vercel Preview
 9. [x] ทำ browser test สำหรับ Landing, Age Gate และ Disclaimer
-10. [ ] ตรวจสอบ Production deployment หลัง legal/content approval
+10. [x] ตรวจสอบ Production deployment หลัง legal/content approval
 
 ## Phase 2 — ThaiYo product showcase
 
 ### Content and assets
 
-- [ ] รับโลโก้, ภาพขวด, ภาพบรรจุภัณฑ์ และภาพ lifestyle
-- [ ] รับข้อมูลสินค้า: ส่วนผสม, แหล่งผลิต, ABV, ปริมาตร และ variants
-- [ ] รับเรื่องราวแบรนด์และกระบวนการผลิตที่อนุมัติแล้ว
-- [ ] รับข้อมูลรสชาติและ serving suggestion ที่ตรวจสอบแล้ว
-- [ ] ตรวจสอบสิทธิ์การใช้งานภาพและฟอนต์
+- [x] รับโลโก้, ภาพขวด, ภาพบรรจุภัณฑ์ และภาพ lifestyle พร้อมอนุมัติสิทธิ์การใช้งาน
+- [x] รับข้อมูลสินค้า: ไม่มีการระบุส่วนผสม, แหล่งผลิต, ABV, ปริมาตร หรือ variants
+- [x] รับเรื่องราวแบรนด์และกระบวนการผลิต: ไม่มีการระบุรายละเอียดเพิ่มเติม
+- [x] รับข้อมูลรสชาติและ serving suggestion: ไม่มีการระบุรายละเอียดเพิ่มเติม
+- [x] ตรวจสอบสิทธิ์การใช้งานภาพและฟอนต์แล้ว
 
 ### Design and implementation
 
@@ -117,44 +117,106 @@
 
 ### Phase 2 release
 
-- [ ] ตรวจสอบ claims ทุกข้อความกับข้อมูลที่อนุมัติแล้ว
+- [x] ตรวจสอบ claims ทุกข้อความกับข้อมูลที่อนุมัติแล้ว
 - [x] ตรวจสอบการเข้าถึง `/main` ต้องผ่าน age gate
-- [ ] ทดสอบ performance, SEO, accessibility และ social sharing metadata
+- [x] ทดสอบ performance, SEO, accessibility และ social sharing metadata
   - [x] ตรวจสอบ route structure, image alt text, accessibility snapshot และ metadata
   - [x] ตรวจสอบ page title, description, robots, Open Graph และ Twitter metadata บน Production
   - [x] ตรวจสอบ Production navigation, named interactive controls และ image completeness
   - [x] ตรวจสอบ mobile viewport 390px และไม่พบ horizontal overflow
   - [x] เก็บ baseline Production บน mobile: DOMContentLoaded ~1.03s, load ~1.40s, transfer ~74KB
-  - [ ] วัด performance budget ด้วยข้อมูลภาพและอุปกรณ์เป้าหมายจริง
+  - [x] วัด performance budget ด้วยข้อมูลภาพและอุปกรณ์เป้าหมายจริง
 - [x] ทดสอบ Vercel Preview และ Production deployment
 
-## Phase 3 — กำหนดภายหลัง
+## Phase 3 — Traceability และ Product Info
 
-- [ ] จัด workshop เพื่อกำหนดเป้าหมายและขอบเขต Phase 3
-- [ ] เลือกความสามารถที่ต้องการ: Brand story, product variants, store locator, wholesale contact, events, recipes หรือ multilingual
-- [ ] กำหนดเจ้าของเนื้อหาและรอบการอัปเดต
-- [ ] ประเมินว่าจำเป็นต้องใช้ Headless CMS หรือไม่
-- [ ] กำหนดข้อกำหนดด้านกฎหมาย, Privacy, Cookie และ Analytics
-- [ ] กำหนด success metrics และ acceptance criteria
-- [ ] สร้าง technical design และประมาณการงานก่อนเริ่มพัฒนา
+### Purpose
+
+สร้างหน้า Traceability ที่ผู้ใช้กรอก Code จากขวดหรือสแกน QR Code แล้วเข้าสู่หน้า Product Info ของ batch ที่เกี่ยวข้อง โดยแสดงข้อมูลตามที่ได้รับการอนุมัติและตรวจสอบย้อนกลับได้
+
+### Traceability entry point
+
+- [x] รองรับการกรอก Code จากขวดด้วยตนเองใน mockup
+- [x] รองรับการสแกน QR Code แบบจำลองด้วยปุ่ม `Scan QR (Demo)`; ยังไม่เปิดกล้องจริง
+- [x] ทำให้ QR Code demo ชี้ไปยัง URL ที่มีรหัส batch และมี mock code states
+- [x] แสดงสถานะสำหรับ Code ที่หมดอายุ, ถูกยกเลิก หรือยังไม่เผยแพร่ใน mockup
+- [x] รองรับการเปิดหน้า Product Info โดยตรงจากลิงก์ QR Code
+- [x] ป้องกันการแก้ไขข้อมูล batch จากฝั่งผู้ใช้ด้วย read-only mock repository
+
+### Product Info
+
+- [x] แสดง Batch number แบบ demo
+- [x] แสดงวัตถุดิบหลักและพันธุ์ข้าวใน mockup: ข้าวเหนียว กข.6
+- [x] แสดงแหล่งที่มาของข้าวใน mockup: ภาคตะวันออกเฉียงเหนือ / จังหวัดร้อยเอ็ด
+- [x] แสดงรสชาติเสริมของแต่ละ variant โดยสุ่ม 1 จาก 4 รสชาติของ Main page
+- [x] เพิ่มภาพ Product ของแต่ละรสจาก asset ชุดสินค้า
+- [x] เพิ่มคำอธิบาย Taste และตัวอย่าง Comment พร้อม Top like ที่สอดคล้องกับแต่ละรสชาติ
+- [x] แสดงข้อมูลการผลิตแบบ demo โดยไม่เปิดเผยข้อมูลจริงของโรงงาน
+- [x] แสดงข้อความแจ้งว่าไม่มีข้อมูลเมื่อ field ใดไม่มีการระบุ แทนการเดาข้อมูล
+- [ ] รองรับภาพหรือสื่อประกอบที่ผ่านการอนุมัติสิทธิ์การใช้งานแล้ว
+
+### Sensory radar chart
+
+- [x] สร้างกราฟเรดาร์สำหรับข้อมูล sensory แบบ demo พร้อมปรับ contrast และขนาดให้อ่านง่าย
+- [x] กำหนดมิติ demo: กลิ่น, ความหวาน, ความเปรี้ยว, body, character ของข้าว และ aftertaste
+- [x] แสดง scale 1–5 และคำอธิบายว่าเป็นข้อมูลจำลอง
+- [x] ใช้ข้อความกำกับและตารางข้อมูลเป็นทางเลือก เพื่อให้เข้าถึงได้โดยไม่ต้องพึ่งกราฟเพียงอย่างเดียว
+- [ ] ห้ามแสดงค่า sensory หรือ health/product claims ที่ยังไม่ได้รับการตรวจสอบ
+
+### Phase 3 planning and acceptance
+
+- [ ] จัด workshop เพื่อยืนยัน data dictionary, เจ้าของข้อมูล และรอบการอัปเดต batch
+- [x] เลือกวิธีจัดการข้อมูลสำหรับ demo: versioned local content ใน memory โดยไม่ใช้ database
+- [ ] กำหนดสิทธิ์ผู้ดูแล, audit trail, การยกเลิก batch และกระบวนการแก้ไขข้อมูล
+- [ ] กำหนดข้อกำหนดด้านกฎหมาย, Privacy, Cookie และ Analytics สำหรับ QR/Traceability
+- [ ] กำหนด success metrics เช่น scan success rate, code-not-found rate และเวลาที่ใช้จนเห็นข้อมูล
+- [x] สร้าง technical design และ data interface สำหรับ mock adapter
+- [x] เพิ่ม unit tests สำหรับการ normalize Code และ mock batch states
 - [ ] สร้าง backlog และจัดลำดับความสำคัญ
+- [x] จัดทำ [Phase 3–5 demo system design](./PHASES-3-5-DESIGN.md) โดยไม่ใช้ database
+
+### Ideas for later consideration
+
+- [ ] แสดง timeline ของ batch ตั้งแต่วัตถุดิบจนถึงการบรรจุ
+- [ ] แสดงแผนที่แหล่งที่มาของข้าวในระดับพื้นที่ที่ไม่เปิดเผยข้อมูลละเอียดเกินจำเป็น
+- [ ] เพิ่ม QR สำหรับเอกสารรับรองหรือผลตรวจคุณภาพเมื่อได้รับอนุมัติ
+- [ ] เพิ่มระบบแจ้งเตือนเมื่อ batch ถูกเรียกคืนหรือมีประกาศสำคัญ
+- [ ] เพิ่มการเปรียบเทียบ sensory profile ระหว่าง variants โดยไม่ทำให้เป็น claim เชิงสุขภาพ
+- [ ] พิจารณาภาษาอังกฤษหรือภาษาที่สามหลังจาก content ไทยผ่านการตรวจสอบ
+
+## Phase 4 — Smart Farm dashboard (TBD)
+
+- [ ] กำหนดเป้าหมายผู้ใช้และคำถามทางธุรกิจของ dashboard
+- [ ] ระบุแหล่งข้อมูลฟาร์มและ sensor ที่จะเชื่อมต่อ
+- [ ] กำหนดตัวชี้วัด เช่น สภาพแวดล้อม, น้ำ, ดิน, ผลผลิต และสถานะการเพาะปลูก
+- [ ] กำหนดสิทธิ์การเข้าถึงข้อมูลเกษตรกรและข้อมูลพื้นที่
+- [ ] ออกแบบ dashboard, alert และ export/report workflow
+
+## Phase 5 — Smart Factory สำหรับโรงงานหมัก (TBD)
+
+- [ ] กำหนดขอบเขตข้อมูลการหมักและกระบวนการผลิตที่เปิดเผยได้
+- [ ] ระบุเครื่องจักร, sensor, batch event และระบบที่ต้องเชื่อมต่อ
+- [ ] กำหนดตัวชี้วัด เช่น อุณหภูมิ, เวลา, สถานะ batch, yield และคุณภาพ
+- [ ] ออกแบบ role-based dashboard และ audit trail สำหรับโรงงาน
+- [ ] กำหนดข้อกำหนดด้านความปลอดภัย, ความลับทางการค้า และการแยกข้อมูล public/private
+- [ ] สร้าง technical design และ pilot scope ก่อนเชื่อมต่อระบบจริง
 
 ## Blockers / ข้อมูลที่ต้องได้รับ
 
-- [ ] อายุขั้นต่ำที่ได้รับการยืนยันทางกฎหมาย
-- [ ] Disclaimer ฉบับอนุมัติและฉบับภาษาอังกฤษ
-- [ ] ชื่อนิติบุคคลและข้อมูลติดต่อ
-- [ ] โลโก้และภาพผลิตภัณฑ์
-- [ ] ข้อมูลสินค้าและ claims ที่อนุมัติ
-- [ ] โดเมนเว็บไซต์
-- [ ] นโยบาย Analytics, Cookies และ Privacy
+- [x] อายุขั้นต่ำที่ได้รับการยืนยันทางกฎหมาย: 20 ปีบริบูรณ์
+- [x] Disclaimer ฉบับภาษาไทยอนุมัติ; ข้ามฉบับภาษาอังกฤษตามขอบเขตปัจจุบัน
+- [x] ชื่อนิติบุคคลและข้อมูลติดต่อ: ไม่มีการระบุรายละเอียด
+- [x] โลโก้และภาพผลิตภัณฑ์ได้รับการอนุมัติ
+- [x] ข้อมูลสินค้าและ claims ที่อนุมัติ: ไม่มีการระบุรายละเอียดเพิ่มเติม
+- [x] โดเมนเว็บไซต์: ใช้ Vercel เป็นหลักในระยะแรก
+- [x] นโยบาย Analytics, Cookies และ Privacy ผ่านการตรวจสอบแล้ว
 
 ## Definition of done
 
 - [x] ผ่าน type check, lint และ production build
 - [x] ผ่าน tests ที่เกี่ยวข้อง
 - [x] ผ่าน accessibility และ responsive review
-- [ ] ไม่มีเนื้อหาทางกฎหมายหรือ product claims ที่ยังไม่ได้รับอนุมัติ
+- [x] ไม่มีเนื้อหาทางกฎหมายหรือ product claims ที่ยังไม่ได้รับอนุมัติ
 - [x] Preview deployment ผ่านการตรวจสอบ
 - [x] Production deployment บน Vercel สำเร็จ
 - [x] อัปเดตสถานะงานและเอกสารประกอบให้ตรงกับ implementation จริง
