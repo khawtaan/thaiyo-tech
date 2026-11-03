@@ -102,7 +102,7 @@ export default function MainPage() {
             <p>สัมผัสคาแรกเตอร์ที่แตกต่างจากฐานข้าวไทยในแต่ละรสชาติ</p>
           </div>
           <div className="flavor-product-stage">
-            <Image src="/images/product_set.png" alt="ThaiYo Sticky Rice Sato collection in Original, Yuzu, Lychee and Thai Herbal flavors" width={2358} height={1316} />
+            <Image src="/images/info/Allset_fullHD.png" alt="ThaiYo Sticky Rice Sato collection in Original, Yuzu, Lychee and Thai Herbal flavors" width={1377} height={768} />
           </div>
           <div className="flavor-grid">
             <Flavor name="Original" note="ต้นตำรับ" tone="gold" />
