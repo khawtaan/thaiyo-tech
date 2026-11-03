@@ -174,6 +174,7 @@
 - [ ] กำหนด success metrics เช่น scan success rate, code-not-found rate และเวลาที่ใช้จนเห็นข้อมูล
 - [x] สร้าง technical design และ data interface สำหรับ mock adapter
 - [x] เพิ่ม unit tests สำหรับการ normalize Code และ mock batch states
+- [x] บันทึก responsive device review สำหรับ manual code, QR scan, mobile และ desktop
 - [ ] สร้าง backlog และจัดลำดับความสำคัญ
 - [x] จัดทำ [Phase 3–5 demo system design](./PHASES-3-5-DESIGN.md) โดยไม่ใช้ database
 
