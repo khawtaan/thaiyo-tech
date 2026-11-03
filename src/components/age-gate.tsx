@@ -65,13 +65,16 @@ export default function AgeGate() {
       </p>
 
       <form onSubmit={handleSubmit} noValidate>
-        <p className="year-help">กรอกปีเกิดเพียงอย่างใดอย่างหนึ่ง หรือกรอกทั้งสองแบบเพื่อยืนยันความถูกต้อง</p>
+        <p id="year-help" className="year-help">กรอกปีเกิดเพียงอย่างใดอย่างหนึ่ง หรือกรอกทั้งสองแบบเพื่อยืนยันความถูกต้อง</p>
         <div className="year-grid">
           <label htmlFor="gregorian-year">
             ปีเกิด ค.ศ.
             <span>Gregorian year (AD)</span>
             <input
               id="gregorian-year"
+              name="gregorianYear"
+              autoComplete="bday-year"
+              aria-describedby="year-help"
               inputMode="numeric"
               pattern="[0-9]*"
               maxLength={4}
@@ -85,6 +88,8 @@ export default function AgeGate() {
             <span>Buddhist year (BE)</span>
             <input
               id="buddhist-year"
+              name="buddhistYear"
+              aria-describedby="year-help"
               inputMode="numeric"
               pattern="[0-9]*"
               maxLength={4}
