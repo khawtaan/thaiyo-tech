@@ -124,6 +124,7 @@
   - [x] ตรวจสอบ page title, description, robots, Open Graph และ Twitter metadata บน Production
   - [x] ตรวจสอบ Production navigation, named interactive controls และ image completeness
   - [x] ตรวจสอบ mobile viewport 390px และไม่พบ horizontal overflow
+  - [x] เก็บ baseline Production บน mobile: DOMContentLoaded ~1.03s, load ~1.40s, transfer ~74KB
   - [ ] วัด performance budget ด้วยข้อมูลภาพและอุปกรณ์เป้าหมายจริง
 - [x] ทดสอบ Vercel Preview และ Production deployment
 
