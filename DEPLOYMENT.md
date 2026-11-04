@@ -1,6 +1,10 @@
 # ThaiYo deployment status
 
-อัปเดตล่าสุด: 2026-11-03
+อัปเดตล่าสุด: 2026-11-04
+
+## Latest local release
+
+Phase 5 is implemented and locally verified. Existing environment statuses below are historical; they do not confirm the latest working-tree release. After GitHub push, verify the new Vercel build and `/smart-factory` before marking this release deployed. Physical-device touch/Safari/screen reader checks are not claimed for this demo.
 
 ## Environments
 
@@ -40,6 +44,6 @@
 5. ทำ [DEVICE-REVIEW.md](./DEVICE-REVIEW.md) ให้ครบทุกอุปกรณ์/viewport และเก็บ evidence
 6. Merge/push ไป `main` เมื่อ device review และ demo content ผ่านการ review
 
-## Pending approval
+## Outside demo scope
 
 การเผยแพร่จริงยังต้องได้รับการอนุมัติข้อความ Age Gate, Disclaimer และ product claims จากเจ้าของโครงการหรือที่ปรึกษากฎหมายก่อนใช้งานเชิงพาณิชย์

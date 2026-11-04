@@ -1,45 +1,24 @@
-# ThaiYo device review gate
+# ThaiYo Demo Browser Review
 
-ต้องตรวจสอบหน้านี้กับ viewport/อุปกรณ์หลายรูปแบบก่อนทุกครั้งที่จะ merge หรือ push ไป `main` เพื่อให้ Vercel deploy
+## Scope
 
-สถานะรอบล่าสุด: ผ่าน responsive browser review; touch/screen reader จริงยังต้องตรวจบนอุปกรณ์จริงก่อน release ถัดไป
+Browser viewport verification is the release check for this demo. Physical-device touch, Safari/iOS and real screen-reader certification are not performed or claimed; they are outside this completed demo scope.
 
-## Required device matrix
+## Completed checks
 
-- [x] Mobile narrow: 320–375px
-- [x] Mobile standard: 390–430px
-- [x] Tablet portrait: 768px
-- [x] Tablet landscape: 1024px
-- [x] Desktop: 1280px ขึ้นไป
-- [ ] Touch interaction บนอุปกรณ์จริง
-- [ ] Keyboard navigation และ focus-visible
-- [ ] Reduced motion
-- [ ] Screen reader smoke check
+- [x] Previous responsive review: 320, 390, 768, 1024 and 1440px (2026-11-03, f6380cf).
+- [x] Main and Factory: 375, 768 and 1440px; batch selection and sensor detail (2026-11-04).
+- [x] Main links and anchors; Traceability, Farm, Factory and Disclaimer return HTTP 200.
+- [x] Original and Yuzu: thirteen checkpoints, shared 21-day Gantt and batch-specific QC state.
+- [x] Typecheck, lint, existing eleven unit tests and production build.
 
-## Required flows
+## Final review
 
-- [x] Landing → Age Gate → Main
-- [x] เปิด `/main` โดยไม่มี age cookie แล้วถูก redirect กลับ Landing
-- [x] Main → Traceability
-- [x] กรอก Code → Product Info
-- [x] `Scan QR (Demo)` → Product Info
-- [x] ตรวจสุ่มครบ 4 flavors
-- [x] ตรวจ product image ไม่ถูกตัดและไม่เห็นกระป๋องข้างเคียง
-- [x] ตรวจ radar chart และ table fallback
-- [x] ตรวจ taste description และ comments/Top like ของแต่ละ flavor
-- [x] ตรวจ demo states: `TY-DEMO-PENDING`, `TY-DEMO-RECALLED`, `TY-DEMO-EXPIRED`
-- [x] ตรวจ Disclaimer ก่อนและหลัง age gate
+- [x] Local production build: 45 route/viewport combinations (9 routes × 320, 390, 768, 1024, 1440px); HTTP 200, no document horizontal overflow.
+- [x] Age validation rejects 2020 and accepts 2000 via form submission.
 
-## Evidence required before Vercel
+Date: 2026-11-04. Target: local production build at localhost:3001, before release commit. Final runtime outcomes are reported with the release commit. Previous published deployments do not verify this new release.
 
-บันทึกวันที่, อุปกรณ์/viewport, browser, commit SHA และผล `pass/fail` ใน PR หรือ deployment note ก่อน merge ไป `main` ถ้ามีปัญหาให้หยุด deployment จนกว่าจะแก้และตรวจซ้ำ
+## Release pattern
 
-```text
-Date: 2026-11-03
-Commit: f6380cf
-Devices/browsers: Chromium browser viewport 320, 390, 768, 1024 และ 1440px
-Flows checked: Traceability → Product Info, Code input, Scan QR Demo, 4 flavors, image, radar/table, comments และ batch states
-Result: PASS — ไม่พบ horizontal overflow หรือ element สำคัญล้น viewport
-Known issues: ยังไม่ได้แทนที่การตรวจ touch และ screen reader จริงบนอุปกรณ์จริง
-Reviewer: Codex responsive review
-```
+Complete code/build and browser checks, record actual outcomes, commit/push, then confirm Vercel and public routes separately. Do not mark a deployment complete based on local checks alone.

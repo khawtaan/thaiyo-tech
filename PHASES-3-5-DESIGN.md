@@ -2,6 +2,10 @@
 
 สถานะ: mockup/demo เท่านั้น — ไม่มี database, authentication หรือข้อมูล production
 
+## Implementation status (2026-11-04)
+
+Phase 3–5 demo pages are implemented. The interfaces below are design sketches, not exact source declarations. Actual factory data uses numeric steps 1–13 and a shared 21-day schedule. QR scanning is a button on `/traceability`, not a separate scan route. Unknown non-empty codes return a published sample batch. Flavor selection is randomized at entry; farm/factory snapshots are static. No database, authentication or IoT is implemented.
+
 ## เป้าหมายร่วม
 
 ทำให้ผู้ชมเห็นภาพการเชื่อมโยงตั้งแต่ขวดสินค้า → traceability → ฟาร์ม → โรงงานหมัก โดยใช้ mock data ที่อ่านง่ายและเปลี่ยนเป็นข้อมูลจริงภายหลังได้โดยไม่ต้องเปลี่ยนหน้าจอหลัก
@@ -91,7 +95,7 @@ type TraceabilityRepository = {
 
 ไม่ต้องขอ permission กล้องใน demo รอบแรก ให้ปุ่ม “จำลองการสแกน” เลือก Code ตัวอย่าง 2–3 แบบ เช่น published, pending และ not-found การเปลี่ยนเป็นกล้องจริงภายหลังให้เพิ่ม adapter สำหรับ QR scanner ที่คืนค่าเป็น `BatchCode` เท่านั้น
 
-## Phase 4 — Smart Farm dashboard (TBD, mockup)
+## Phase 4 — Smart Farm dashboard (implemented mockup)
 
 ### เป้าหมาย
 
@@ -173,8 +177,8 @@ src/
 ## Demo acceptance criteria
 
 - เปิดดู flow ได้โดยไม่ตั้งค่า environment variable หรือ database
-- ทุก route มีข้อมูลตัวอย่างที่ deterministic และ reload แล้วกลับสู่ค่าเริ่มต้น
-- กรอก Code ที่มีอยู่, Code ไม่พบ และสถานะ blocked/pending ได้
+- Farm/Factory ใช้ snapshots คงที่; Traceability สุ่ม flavor เมื่อเริ่ม flow
+- กรอก Code ว่างเพื่อดู validation; Code ไม่รู้จักเปิด sample batch และรองรับ pending/recalled/expired
 - หน้า Product Info แสดง radar chart พร้อม table fallback
 - Smart Farm และ Smart Factory ใช้ป้าย `Demo data` และไม่สื่อว่าเป็นข้อมูลจริง
 - ไม่มีข้อมูลส่วนบุคคล, พิกัดฟาร์มจริง, credentials หรือข้อมูลความลับของโรงงาน

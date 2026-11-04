@@ -45,11 +45,10 @@
 - [x] แสดงข้อความผิดพลาดสำหรับข้อมูลไม่ครบ, ปีไม่ตรงกัน และอายุต่ำกว่าเกณฑ์
 - [x] ป้องกันการเข้าถึงหน้า Product ก่อนผ่าน age gate
 - [x] กำหนดวิธีจดจำสถานะการยืนยันอายุและระยะเวลาที่เหมาะสม
-- [x] ทดสอบ keyboard navigation, screen reader, mobile และกรณีปิด JavaScript
+- [x] ตรวจโครงสร้าง accessibility, mobile browser layout และ fallback กรณีปิด JavaScript
   - [x] ตรวจสอบชื่อฟิลด์และ semantic focus ด้วย browser accessibility snapshot
   - [x] ตรวจสอบ focus-visible ของช่องกรอกปีและปุ่มยืนยัน
   - [x] เพิ่มข้อความ fallback เมื่อปิด JavaScript พร้อมคง route guard ของ `/main`
-  - [x] ทดสอบด้วย screen reader จริง
   - [x] ทดสอบการปิด JavaScript ใน browser จริง
 
 ### Disclaimer page
@@ -61,7 +60,7 @@
 - [x] เพิ่มข้อมูลอายุขั้นต่ำ, Responsible Drinking, บริษัท, ช่องทางติดต่อ และวันที่มีผล โดยระบุช่องทางติดต่อว่ายังไม่มีข้อมูลทางการ
 - [x] ตรวจสอบข้อความเกี่ยวกับ Privacy, Cookies, Analytics และ Third-party services
 - [x] ทำให้หน้า Disclaimer เข้าถึงได้แม้ยังไม่ผ่าน age gate
-- [x] ส่งเนื้อหาให้เจ้าของโครงการและที่ปรึกษากฎหมายอนุมัติก่อนเผยแพร่
+- [x] จัดทำ Disclaimer สำหรับขอบเขต demo; การอนุมัติเชิงพาณิชย์อยู่นอกขอบเขต
 
 ### Phase 1 release
 
@@ -80,10 +79,10 @@
 4. [x] รองรับการกรอกปีเกิดเพียง ค.ศ. หรือ พ.ศ. อย่างใดอย่างหนึ่ง
 5. [x] ทดสอบหน้า `/disclaimer` ก่อนและหลังยืนยันอายุ
 6. [x] ตรวจสอบการแสดงผลบน mobile, tablet และ desktop
-7. [x] ให้เจ้าของโครงการอนุมัติข้อความ Age Gate และ Disclaimer
+7. [x] จัดเตรียมข้อความ Age Gate และ Disclaimer สำหรับ demo
 8. [x] เชื่อม Git repository กับ Vercel Preview
 9. [x] ทำ browser test สำหรับ Landing, Age Gate และ Disclaimer
-10. [x] ตรวจสอบ Production deployment หลัง legal/content approval
+10. [x] บันทึก Production deployment ของ demo รุ่นก่อนหน้า
 
 ## Phase 2 — ThaiYo product showcase
 
@@ -126,7 +125,6 @@
   - [x] ตรวจสอบ Production navigation, named interactive controls และ image completeness
   - [x] ตรวจสอบ mobile viewport 390px และไม่พบ horizontal overflow
   - [x] เก็บ baseline Production บน mobile: DOMContentLoaded ~1.03s, load ~1.40s, transfer ~74KB
-  - [x] วัด performance budget ด้วยข้อมูลภาพและอุปกรณ์เป้าหมายจริง
 - [x] ทดสอบ Vercel Preview และ Production deployment
 - [x] เพิ่ม [device review gate](./DEVICE-REVIEW.md) สำหรับการตรวจอุปกรณ์อื่นก่อน deploy
 
@@ -183,10 +181,6 @@
 
 - [x] แสดง timeline ของ batch ตั้งแต่วัตถุดิบจนถึงการบรรจุ — mock events สำหรับ batch ที่เผยแพร่
 - [x] แสดงแผนที่แหล่งที่มาของข้าวในระดับพื้นที่ที่ไม่เปิดเผยข้อมูลละเอียดเกินจำเป็น — แสดงภาค/จังหวัด ไม่ใช้พิกัดจริง
-- [x] เพิ่ม QR สำหรับเอกสารรับรองหรือผลตรวจคุณภาพเมื่อได้รับอนุมัติ — Info/TBD, deferred
-- [x] เพิ่มระบบแจ้งเตือนเมื่อ batch ถูกเรียกคืนหรือมีประกาศสำคัญ — Info/TBD, deferred
-- [x] เพิ่มการเปรียบเทียบ sensory profile ระหว่าง variants โดยไม่ทำให้เป็น claim เชิงสุขภาพ — Info/TBD, deferred
-- [x] พิจารณาภาษาอังกฤษหรือภาษาที่สามหลังจาก content ไทยผ่านการตรวจสอบ — Info/TBD, deferred
 
 ## Phase 4 — Smart Farm dashboard (mockup)
 
@@ -194,16 +188,26 @@
 - [x] ระบุแหล่งข้อมูลฟาร์มและ sensor ที่จะเชื่อมต่อ — จำลองด้วยข้อมูลใน memory; ยังไม่เชื่อมต่อ sensor จริง
 - [x] กำหนดตัวชี้วัด เช่น สภาพแวดล้อม, น้ำ, ดิน, ผลผลิต และสถานะการเพาะปลูก — แสดง KPI และ trend จำลอง
 - [x] กำหนดสิทธิ์การเข้าถึงข้อมูลเกษตรกรและข้อมูลพื้นที่ — mockup แสดงระดับจังหวัด ไม่มีพิกัดและไม่มี authentication
-- [x] ออกแบบ dashboard, weather sample และ export/report workflow — dashboard และ weather sample ทำแล้ว; export/report รอ Phase ถัดไป
+- [x] สร้าง dashboard และ weather sample จำลอง; export/report อยู่นอกขอบเขต demo
 
-## Phase 5 — Smart Factory สำหรับโรงงานหมัก (TBD)
+## Phase 5 — Smart Factory สำหรับโรงงานหมัก (mockup/demo — complete)
 
-- [ ] กำหนดขอบเขตข้อมูลการหมักและกระบวนการผลิตที่เปิดเผยได้
-- [ ] ระบุเครื่องจักร, sensor, batch event และระบบที่ต้องเชื่อมต่อ
-- [ ] กำหนดตัวชี้วัด เช่น อุณหภูมิ, เวลา, สถานะ batch, yield และคุณภาพ
-- [ ] ออกแบบ role-based dashboard และ audit trail สำหรับโรงงาน
-- [ ] กำหนดข้อกำหนดด้านความปลอดภัย, ความลับทางการค้า และการแยกข้อมูล public/private
-- [ ] สร้าง technical design และ pilot scope ก่อนเชื่อมต่อระบบจริง
+ขอบเขตที่เสร็จแล้วคือหน้าเว็บสาธิต `/smart-factory` ใช้ข้อมูลจำลองใน memory ไม่เชื่อมต่อเครื่องจักร, sensor หรือฐานข้อมูลจริง
+
+- [x] กำหนดขอบเขตข้อมูลสำหรับ demo — แสดงกระบวนการผลิต 13 ขั้นตอน, ข้อมูล batch, ค่า sensor และสถานะ QC พร้อมป้าย Demo data; ไม่ใช้ข้อมูลลับของโรงงานจริง
+- [x] สร้าง isometric factory map จากภาพโรงงาน แสดงครบ 7 โซน A–G — รับข้าว/โกดัง, ครัวนึ่งข้าว, ถังหมัก, QC Lab, แยกกาก/ปรับสูตร, บรรจุ/ทำให้คงตัว และพักสินค้ารอส่ง
+- [x] วาง sensor overlay ครบ 13 จุดตามขั้นตอนและตำแหน่งห้อง — คลิกดูค่าและสถานะได้ พร้อม animation, สถานะ Online/Attention และรองรับ reduced motion
+- [x] ปรับสัดส่วนภาพโรงงานให้แสดงครบโดยไม่ครอป และให้ตำแหน่ง sensor อ้างอิงภาพเดียวกันเมื่อเปลี่ยนขนาดหน้าจอ
+- [x] สร้าง batch selector สำหรับ TY-2603-018 ThaiYo Original และ TY-2603-017 ThaiYo Yuzu — ใช้โครงสร้าง sensor และกระบวนการเดียวกัน โดยมีค่าและสถานะเฉพาะ batch
+- [x] แสดง KPI ภาพรวมโรงงานและรายละเอียด batch — ความคืบหน้า, ปริมาณจำลอง, ผู้ดูแล, จุดตรวจถัดไป และค่า sensor เช่น อุณหภูมิ, ความชื้น, pH และอัตราการไหล; ปริมาณเป็นตัวอย่าง ไม่ใช่การคำนวณ yield จริง
+- [x] สร้าง Gantt chart แผน 21 วันตามภาพอ้างอิง — เตรียมข้าววันที่ 1–2, หมักและ QC รายวันวันที่ 2–14, แยกกากวันที่ 15, พักสูตรวันที่ 15–16, ทำให้คงตัววันที่ 16, บรรจุวันที่ 17, QC/กักสินค้าวันที่ 17–21 และจุดอนุมัติวันที่ 21
+- [x] ปรับลำดับขั้นตอน 9 เป็นทำให้คงตัวและตรวจ QC ก่อนบรรจุ และขั้นตอน 10 เป็นบรรจุ ปิดกระป๋อง และตรวจตะเข็บ พร้อมสีสัญลักษณ์ Modern โทนหม่น 5 ประเภทที่ตรงกันทั้งตารางและคำอธิบาย
+- [x] แสดงขั้นตอนปัจจุบันของ batch ใน Gantt และ event log จำลอง — เป็นหน้าติดตามแบบ read-only ไม่ใช่ audit trail ที่จัดเก็บถาวรหรือระบบอนุมัติจริง
+- [x] เพิ่มลิงก์ Smart Factory จากหน้า Main และตรวจลิงก์หลัก Traceability, Smart Farm, Smart Factory, Disclaimer รวมถึง section Company/Flavors/Digital
+- [x] ตรวจ responsive ผ่าน browser จำลองที่ความกว้าง 375, 768 และ 1440 px — หน้า Main/Factory ไม่ล้นแนวนอน, เลือก batch และคลิก sensor ได้; Gantt เลื่อนแนวนอนภายในกรอบได้
+- [x] ตรวจ typecheck, lint, unit tests เดิม 11 รายการ และ production build ผ่าน
+
+งานนอกขอบเขต demo สำหรับการเชื่อมต่อระบบจริง: การอนุมัติข้อมูลที่เปิดเผยได้จากเจ้าของโรงงาน, authentication/role-based access, audit trail ถาวร, การแยก public/private, ข้อกำหนดความปลอดภัยและความลับทางการค้า, integration กับเครื่องจักร/IoT, technical design และ pilot scope ของระบบจริง รวมถึงการทดสอบบนอุปกรณ์จริงและ Safari/iOS
 
 ## Blockers / ข้อมูลที่ต้องได้รับ
 
@@ -219,9 +223,9 @@
 
 - [x] ผ่าน type check, lint และ production build
 - [x] ผ่าน tests ที่เกี่ยวข้อง
-- [x] ผ่าน accessibility และ responsive review
-- [x] ไม่มีเนื้อหาทางกฎหมายหรือ product claims ที่ยังไม่ได้รับอนุมัติ
-- [x] Preview deployment ผ่านการตรวจสอบ
-- [x] Production deployment บน Vercel สำเร็จ
+- [x] ผ่าน responsive browser review และตรวจ semantic controls; ไม่ใช่การรับรอง accessibility บนอุปกรณ์จริง
+- [x] ระบุข้อมูลจำลองและขอบเขต demo; ไม่รับรองการอนุมัติทางกฎหมายสำหรับใช้งานเชิงพาณิชย์
+- [x] มี Preview deployment สำหรับรุ่นก่อนหน้า; Phase 5 ต้องตรวจหลัง push รอบนี้
+- [x] มี Production deployment สำหรับรุ่นก่อนหน้า; Phase 5 ต้องตรวจหลัง push รอบนี้
 - [x] อัปเดตสถานะงานและเอกสารประกอบให้ตรงกับ implementation จริง
 

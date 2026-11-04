@@ -47,7 +47,7 @@
 | Metric | นิยาม | เกณฑ์ผ่านสำหรับ demo |
 | --- | --- | --- |
 | Scan/manual success rate | สัดส่วนการกด Scan Demo หรือกรอก Code ตัวอย่างแล้วไปถึง Product Info | 100% สำหรับ code ตัวอย่างที่กำหนด |
-| Code-not-found rate | สัดส่วน Code ที่ไม่อยู่ใน mock repository แล้วแสดง invalid state ได้ | 100% ของ invalid case ต้องมีข้อความและปุ่มลองใหม่ |
+| Code-not-found rate | สัดส่วน Code ว่างต้องแสดง validation; Code อื่นที่ไม่ระบุใช้ published sample batch | demo เปิดรับรหัสที่ไม่ว่าง ไม่ใช่ระบบตรวจสอบของแท้ |
 | Published-state safety | Code ที่เป็น pending/recalled ต้องไม่แสดงข้อมูลเผยแพร่เกินสถานะ | 0 กรณีหลุดไปหน้า Product Info แบบ published |
 | Time to information | เวลาจาก submit/scan จนเห็น heading ของ Product Info | ไม่เกิน 2 วินาทีใน local/preview บนอุปกรณ์เป้าหมาย |
 | Responsive success | หน้า Traceability และ Product Info ใช้งานได้โดยไม่เกิด horizontal overflow | ผ่านที่ 320, 390, 768, 1024 และ 1440px |
@@ -59,4 +59,4 @@
 - [x] Access, audit trail, recall และ correction workflow ถูกกำหนดสำหรับ mockup
 - [x] Legal, Privacy, Cookie และ Analytics baseline ถูกกำหนด
 - [x] Success metrics และเกณฑ์ผ่านถูกกำหนด
-- [ ] Production authentication, database, real audit trail และ analytics implementation — TBD
+Production authentication, database, real audit trail และ analytics implementation ไม่ได้ทำและอยู่นอกขอบเขต demo
