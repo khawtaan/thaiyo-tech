@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
+import ProvinceMap from "@/components/province-map";
 import { useParams, useSearchParams } from "next/navigation";
 import { getDemoFlavor } from "@/lib/demo-flavors";
 import { getDemoBatch } from "@/lib/demo-traceability";
@@ -43,7 +43,7 @@ export default function ProductInfoPage() {
                 <ol className="batch-timeline" aria-label="Batch production timeline">{batch.timeline.map((event) => <li key={event.label}><span className={`timeline-dot timeline-dot-${event.status}`} aria-hidden="true" /><div><strong>{event.label}</strong><p>{event.detail}</p><small>{event.status === "approved" ? "Approved demo information" : "Demo event"}</small></div></li>)}</ol>
               </div>
             </div>
-            <section className="origin-map-card" aria-labelledby="origin-map-title"><p className="section-number">ORIGIN AREA</p><h3 id="origin-map-title">แหล่งที่มาบนแผนที่ประเทศไทย</h3><div className="origin-map-visual" role="img" aria-label={`ประเทศไทย ไฮไลต์ ${batch.originArea.province}`}><Image src="/images/thailand-origin-map.png" alt="" width={1024} height={1536} /><span className="map-region-label">ประเทศไทย</span><span className="map-province-label">ไฮไลต์ {batch.originArea.province}</span></div></section>
+            <section className="origin-map-card" aria-labelledby="origin-map-title"><p className="section-number">ORIGIN AREA</p><h3 id="origin-map-title">แหล่งที่มาบนแผนที่ประเทศไทย</h3><ProvinceMap province={batch.originArea.province} /></section>
           </div>
       </section>}
       <section className="taste-section" aria-labelledby="taste-title">

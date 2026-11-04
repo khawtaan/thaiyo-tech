@@ -61,7 +61,7 @@ export default function SmartFactoryPage() {
 
       <FactoryGantt batch={batch} />
 
-      <section className="factory-events"><div><p className="section-number">EVENT LOG / DEMO</p><h2>เหตุการณ์ของ batch</h2></div><div className="event-list">{batch.events.map((event) => <div className="event-row" key={`${event.at}-${event.label}`}><span>{event.at}</span><div><strong>{event.label}</strong><small>{event.status}</small></div><i className={event.status === "กำลังทำงาน" ? "event-live" : ""} /></div>)}</div></section>
+      <section className="factory-events"><div><p className="section-number">EVENT LOG / DEMO</p><h2>เหตุการณ์ของ batch</h2><p className="event-snapshot">ข้อมูลจำลอง ณ {batch.observedAt}</p></div><div className="event-list">{batch.events.map((event) => <div className="event-row" key={`${event.at}-${event.label}`}><span>{event.at}</span><div><strong>{event.label}</strong><small>{event.status}</small></div><i className={event.status === "กำลังทำงาน" ? "event-live" : ""} /></div>)}</div></section>
       <p className="dashboard-disclaimer">ข้อมูลทั้งหมดในหน้านี้เป็น Demo data สำหรับสาธิตแนวคิด Smart Factory ไม่ใช่ข้อมูล sensor หรือผลตรวจ QC จริง</p>
     </main>
   );

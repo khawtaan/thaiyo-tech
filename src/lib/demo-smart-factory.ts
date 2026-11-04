@@ -14,6 +14,7 @@ export type FactoryBatch = {
   batchNumber: string;
   product: string;
   startedAt: string;
+  observedAt: string;
   stage: FactoryStage;
   status: "on-track" | "review" | "blocked";
   progress: number;
@@ -44,18 +45,19 @@ const FACTORY_BATCH_SNAPSHOTS: FactoryBatch[] = [
   {
     batchNumber: "TY-2603-018",
     product: "ThaiYo Original · Craft Sato",
-    startedAt: "เริ่มหมัก 15 มี.ค. 2026 · 08:30 น.",
+    startedAt: "เริ่มกระบวนการ 15 มี.ค. 2026 · 08:30 น.",
+    observedAt: "27 มี.ค. 2026 · วันที่ 13 ของแผน",
     stage: 5,
     status: "on-track",
     progress: 62,
     yield: "1,240 L",
     operator: "ทีมผลิต A",
-    nextCheckpoint: "QC รายวัน · อีก 02:14 ชม.",
+    nextCheckpoint: "QC ระหว่างหมัก · 28 มี.ค. 2026",
     events: [
-      { at: "08:30", label: "เริ่มกระบวนการหมัก", status: "เสร็จแล้ว" },
-      { at: "10:15", label: "เติมหัวเชื้อและปิดถัง", status: "เสร็จแล้ว" },
-      { at: "วันนี้", label: "หมักควบคุมอุณหภูมิ", status: "กำลังทำงาน" },
-      { at: "พรุ่งนี้", label: "ตรวจ QC ระหว่างหมัก", status: "รอดำเนินการ" },
+      { at: "15 มี.ค. 2026", label: "ตรวจรับ ล้าง และแช่ข้าว · วันที่ 1", status: "เสร็จแล้ว" },
+      { at: "16 มี.ค. 2026", label: "เติมหัวเชื้อและเริ่มหมัก · วันที่ 2", status: "เสร็จแล้ว" },
+      { at: "27 มี.ค. 2026", label: "หมักควบคุมอุณหภูมิ · วันที่ 13", status: "กำลังทำงาน" },
+      { at: "28 มี.ค. 2026", label: "ตรวจ QC ระหว่างหมัก · วันที่ 14", status: "รอดำเนินการ" },
     ],
     sensors: [
       { id: "S-A1", label: "โกดังข้าว · ความชื้น", value: "12.4", unit: "%", status: "online", position: { left: "17%", top: "44%" }, stage: 1 },
@@ -76,19 +78,20 @@ const FACTORY_BATCH_SNAPSHOTS: FactoryBatch[] = [
   {
     batchNumber: "TY-2603-017",
     product: "ThaiYo Yuzu · Craft Sato",
-    startedAt: "เริ่มหมัก 14 มี.ค. 2026 · 14:00 น.",
+    startedAt: "เริ่มกระบวนการ 14 มี.ค. 2026 · 14:00 น.",
+    observedAt: "31 มี.ค. 2026 · วันที่ 18 ของแผน",
     stage: 11,
     status: "review",
     progress: 84,
     yield: "980 L",
     operator: "ทีมผลิต B",
-    nextCheckpoint: "รอผู้ตรวจอนุมัติ · วันนี้ 16:30 น.",
+    nextCheckpoint: "ทบทวนผลเพื่ออนุมัติปล่อยสินค้า · 3 เม.ย. 2026 (เมื่อ QC ผ่าน)",
     events: [
-      { at: "14 มี.ค.", label: "เตรียมและเริ่มหมัก", status: "เสร็จแล้ว" },
-      { at: "วันที่ 14", label: "สิ้นสุดการหมักควบคุมอุณหภูมิ", status: "เสร็จแล้ว" },
-      { at: "วันที่ 17", label: "บรรจุ ปิดกระป๋อง และตรวจตะเข็บ", status: "เสร็จแล้ว" },
-      { at: "วันนี้", label: "ตรวจ QC สินค้าสำเร็จรูป", status: "รอตรวจทาน" },
-      { at: "ถัดไป", label: "กักสินค้ารอผล QC และอนุมัติปล่อยสินค้า", status: "รอดำเนินการ" },
+      { at: "14 มี.ค. 2026", label: "ตรวจรับ ล้าง และแช่ข้าว · วันที่ 1", status: "เสร็จแล้ว" },
+      { at: "27 มี.ค. 2026", label: "สิ้นสุดการหมักควบคุมอุณหภูมิ · วันที่ 14", status: "เสร็จแล้ว" },
+      { at: "30 มี.ค. 2026", label: "บรรจุ ปิดกระป๋อง และตรวจตะเข็บ · วันที่ 17", status: "เสร็จแล้ว" },
+      { at: "31 มี.ค. 2026", label: "ตรวจ QC สินค้าสำเร็จรูป · วันที่ 18", status: "รอตรวจทาน" },
+      { at: "3 เม.ย. 2026", label: "ทบทวนผลและอนุมัติปล่อยสินค้าเมื่อ QC ผ่าน · วันที่ 21", status: "รอดำเนินการ" },
     ],
     sensors: [
       { id: "S-B6", label: "ถังหมัก B-01", value: "25.8", unit: "°C", status: "online", position: { left: "47%", top: "52%" }, stage: 5 },

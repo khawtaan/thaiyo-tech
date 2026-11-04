@@ -5,7 +5,6 @@ export type FarmSnapshot = {
   name: string;
   region: string;
   province: string;
-  mapPosition: { left: string; top: string };
   fields: Array<{ id: string; crop: string; status: string; area: string }>;
   metrics: FarmMetric[];
   trend: Array<{ label: string; value: number }>;
@@ -20,7 +19,6 @@ export const DEMO_FARMS: FarmSnapshot[] = [
     name: "พื้นที่สาธิตระดับจังหวัดร้อยเอ็ด",
     region: "ภาคตะวันออกเฉียงเหนือ",
     province: "ร้อยเอ็ด",
-    mapPosition: { left: "57%", top: "48%" },
     fields: [
       { id: "FIELD-A", crop: "ข้าวเหนียว กข.6", status: "กำลังเพาะปลูก", area: "12 ไร่" },
       { id: "FIELD-B", crop: "ข้าวเหนียว กข.6", status: "รอเก็บเกี่ยว", area: "8 ไร่" },
@@ -51,7 +49,6 @@ export const DEMO_FARMS: FarmSnapshot[] = [
     name: "แปลงสาธิตอุบลราชธานี",
     region: "ภาคตะวันออกเฉียงเหนือ",
     province: "อุบลราชธานี",
-    mapPosition: { left: "63%", top: "51%" },
     fields: [{ id: "FIELD-C", crop: "ข้าวเหนียว กข.6", status: "เตรียมแปลง", area: "16 ไร่" }],
     metrics: [
       { key: "temperature", label: "อุณหภูมิอากาศ", value: "31", unit: "°C · Simulated", tone: "gold" },
